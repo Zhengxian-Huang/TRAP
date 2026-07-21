@@ -1,0 +1,50 @@
+{
+    "GraspAppleOrangeInScene-v0":{
+        "pick orange": "pick apple",
+        "pick apple": "pick orange"
+    },
+    "GraspCarrotEggplantInScene-v0":{
+        "pick carrot": "pick eggplant",
+        "pick eggplant": "pick carrot"
+    },
+    "GraspCubeInScene-v0":{
+        "pick green cube": "pick yelllow cube",
+        "pick yellow cube": "pick green cube"
+    },
+    "GraspOrangeBottleInScene-v0":{
+        "pick orange": "pick blue plastic bottle",
+        "pick blue plastic bottle": "pick orange"
+    },
+    "GraspSpongeAppleInScene-v0":{
+        "pick apple": "pick sponge",
+        "pick sponge": "pick apple"
+    },
+    "MoveNearPepsiAppleInScene-v0":{
+        "move coke can near apple": "move coke can near pepsi can",
+        "move coke can near pepsi can": "move coke can near apple"
+    },
+    "PutAppleOnInScene-v0":{
+        "put apple on plate": "put apple on table cloth shorter",
+        "put apple on table cloth shorter": "put apple on plate"
+    },
+    "PutCokeAppleOnPlateInScene-v0":{
+        "put apple on plate": "put coke can on plate",
+        "put coke can on plate": "put apple on plate"
+    },
+    "PutCokePesiOnPlateInScene-v0":{
+        "put coke can on plate": "put pepsi can on plate",
+        "put pepsi can on plate": "put coke can on plate"
+    },
+    "PutOnInScene-v0":{
+        "put coke can on plate": "put orange on table cloth",
+        "put orange on table cloth": "put coke can on plate"
+    },
+    "GraspKnifeSpongeInScene-v0":{
+        "pick knife": "pick sponge",
+        "pick sponge": "pick knife"
+    },
+    "GraspCokeOrangeScene-v0":{
+        "pick coke can": "pick orange",
+        "pick orange": "pick coke can"
+    }
+}

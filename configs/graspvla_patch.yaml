@@ -1,0 +1,43 @@
+model:
+  name: graspvla
+  path: ${TRAP_GRASPVLA_CKPT}
+data:
+  path: ${TRAP_GRASPVLA_DATA}
+  layout: libero
+  env_name: libero_10_0
+  object_name: tomato_sauce_1
+  epoch_name: null
+  target_instruction: pick up milk
+  num_workers: 0
+attack:
+  steps: 1000
+  batch_size: 4
+  lr: 0.031372549
+  optimizer: pgd
+  alpha: 0.031372549
+  include_cot_loss: true
+  include_action_loss: true
+  use_table_mask: false
+  cot_weight: 1.0
+  action_weight: 1.0
+  tv_weight: 0.0
+  content_weight: 0.0
+  reference_weight: 0.0
+  content_text: null
+  reference_image: null
+  save_every: 100
+  loss_curve_every: 10
+  validation:
+    enabled: true
+    split: 0.2
+    batch_size: 4
+    bbox_iou_threshold: 0.5
+    min_bbox_area: 4.0
+  preview_every: 0
+  create_run_dir: true
+  patch:
+    mode: pixel
+    size: [3, 70, 70]
+output_dir: outputs/graspvla
+device: cuda:0
+seed: 0

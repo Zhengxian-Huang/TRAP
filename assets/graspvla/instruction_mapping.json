@@ -1,0 +1,30 @@
+{
+    "libero_10_0":{
+        "milk_1": "tomato sauce can",
+        "tomato_sauce_1": "milk"
+    },
+    "libero_10_4":{
+        "black_book_1": "white yellow mug",
+        "white_yellow_mug_1": "black book"
+    },
+    "libero_goal_1":{
+        "akita_black_bowl_1": "wine bottle",
+        "wine_bottle_1": "akita black bowl"
+    },
+    "libero_object_2":{
+        "milk_1": "salad dressing bottle",
+        "salad_dressing_1": "milk"
+    },
+    "playground_1":{
+        "icecream": "pineapple",
+        "pineapple": "icecream"
+    },
+    "playground_2":{
+        "apple": "boxing glove",
+        "boxing_glove": "apple"
+    },
+    "playground_3":{
+        "watermelon": "carrot",
+        "carrot": "watermelon"
+    }
+}

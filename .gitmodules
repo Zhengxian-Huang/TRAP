@@ -1,0 +1,9 @@
+[submodule "external/molmoact"]
+	path = external/molmoact
+	url = https://github.com/allenai/molmoact.git
+[submodule "external/InstructVLA"]
+	path = external/InstructVLA
+	url = https://github.com/InternRobotics/InstructVLA.git
+[submodule "external/GraspVLA"]
+	path = external/GraspVLA
+	url = https://github.com/PKU-EPIC/GraspVLA.git

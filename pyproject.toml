@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trap-vla"
+version = "0.1.0"
+description = "Reusable adversarial patch attacks for VLA models."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "matplotlib",
+  "numpy",
+  "opencv-python",
+  "pillow",
+  "pyyaml",
+  "torch",
+  "torchvision",
+  "tqdm",
+  "einops",
+  "transformers",
+]
+
+[project.scripts]
+trap-attack = "trap.cli.attack:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
